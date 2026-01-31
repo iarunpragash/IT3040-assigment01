@@ -156,10 +156,10 @@ const positiveCases = [
   },
 
   {
-    id: "Neg_Fun_0022",
-    input: "CHATGPT  ayath OPENAI  samaagama pasupasa sitinnee vena kavuruvath novee, lova aQQka ekee biliyanapathiyaa, ilon maskYA. lova vYAvasaayakayan athara ihaLinma vaejaBAena ohu teslaa vidhuli mootar raTha samaagamee dha, praThama paudhgalika aBhYAvakaasha samaagama vuu spees eks aayathanayee dha aaramBhakayaaya. ohu maeethadhii tvitar samaagama dha mila dhii gaththeeya. dhakuNu aprikaavee upatha laebuu maskgee adha nivahana aemerikaavaya. OpenAI  samaagamee praDhaaniyaa saeem ooltman nisaa bohoo dhenaku ilon mask mee pasupasa sitina bava nodhannavaa venna puLuvani.",
-    expected: "CHATGPT  අයත් OPENAI  සමාගම පසුපස සිටින්නේ වෙන කවුරුවත් නොවේ, ලොව අංක එකේ බිලියනපතියා, ඉලොන් මස්ක්ය. ලොව ව්‍යවසායකයන් අතර ඉහළින්ම වැජඹෙන ඔහු ටෙස්ලා විදුලි මෝටර් රථ සමාගමේ ද, ප්‍රථම පෞද්ගලික අභ්‍යවකාශ සමාගම වූ ස්පේස් එක්ස් ආයතනයේ ද ආරම්භකයාය. ඔහු මෑතදී ට්විටර් සමාගම ද මිල දී ගත්තේය. දකුණු අප්‍රිකාවේ උපත ලැබූ මස්ක්ගේ අද නිවහන ඇමෙරිකාවය. OpenAI  සමාගමේ ප්‍රධානියා සෑම් ඕල්ට්මන් නිසා බොහෝ දෙනකු ඉලොන් මස්ක් මේ පසුපස සිටින බව නොදන්නවා වෙන්න පුළුවනි.",
-
+    id: "Pos_Fun_0022",
+    input: "oyaata party ekata enna baeridha? api hari fun ekak ganna hadhanne. snacks gannaththoone.",
+    expected: "ඔයාට party එකට එන්න බැරිද? අපි හරි fun එකක් ගන්න හදන්නෙ. snacks ගන්නත්තෝනෙ.",
+  
   },
 
   {
@@ -216,13 +216,12 @@ const negativeCases = [
     expected: "මම ඔයාගේ ගෙදර එනවා. ඔයා මට එක කියන්න ඕනෙ." 
   },
 
-
-
   {
-    id: "Pos_Fun_00022",
-    input: "oyaata party ekata enna baeridha? api hari fun ekak ganna hadhanne. snacks gannaththoone.",
-    expected: "ඔයාට party එකට එන්න බැරිද? අපි හරි fun එකක් ගන්න හදන්නෙ. snacks ගන්නත්තෝනෙ." 
+    id: "Neg_Fun_0007",
+    input: "CHATGPT  ayath OPENAI  samaagama pasupasa sitinnee vena kavuruvath novee, lova aQQka ekee biliyanapathiyaa, ilon maskYA. lova vYAvasaayakayan athara ihaLinma vaejaBAena ohu teslaa vidhuli mootar raTha samaagamee dha, praThama paudhgalika aBhYAvakaasha samaagama vuu spees eks aayathanayee dha aaramBhakayaaya. ohu maeethadhii tvitar samaagama dha mila dhii gaththeeya. dhakuNu aprikaavee upatha laebuu maskgee adha nivahana aemerikaavaya. OpenAI  samaagamee praDhaaniyaa saeem ooltman nisaa bohoo dhenaku ilon mask mee pasupasa sitina bava nodhannavaa venna puLuvani.",
+    expected: "CHATGPT  අයත් OPENAI  සමාගම පසුපස සිටින්නේ වෙන කවුරුවත් නොවේ, ලොව අංක එකේ බිලියනපතියා, ඉලොන් මස්ක්ය. ලොව ව්‍යවසායකයන් අතර ඉහළින්ම වැජඹෙන ඔහු ටෙස්ලා විදුලි මෝටර් රථ සමාගමේ ද, ප්‍රථම පෞද්ගලික අභ්‍යවකාශ සමාගම වූ ස්පේස් එක්ස් ආයතනයේ ද ආරම්භකයාය. ඔහු මෑතදී ට්විටර් සමාගම ද මිල දී ගත්තේය. දකුණු අප්‍රිකාවේ උපත ලැබූ මස්ක්ගේ අද නිවහන ඇමෙරිකාවය. OpenAI  සමාගමේ ප්‍රධානියා සෑම් ඕල්ට්මන් නිසා බොහෝ දෙනකු ඉලොන් මස්ක් මේ පසුපස සිටින බව නොදන්නවා වෙන්න පුළුවනි.",
   },
+
 
   {
     id: "Neg_Fun_0008",
@@ -251,9 +250,6 @@ const negativeCases = [
     input: "ffnfnmlfnmltn fjnbfkrrh rkhmmlm tmhl5my5lye5lymolkjuyml hmyljmlt jtnhrenno nhkrehohnmkhmtm h5khm5olho 5o",
     expected: "ffnfnmlfnmltn fjnbfkrrh rkhmmlm tmhl5my5lye5lymolkjuyml hmyljmlt jtnhrenno nhkrehohnmkhmtm h5khm5olho 5o"
   }
-
-
-
   
 ];
 
